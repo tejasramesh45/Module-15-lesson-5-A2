@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: #030136;
+            font-family: cursive;
+            text-align: center;
+        }
+        h1 {
+            color: rgb(0, 149, 255);
+            margin-top: 20vh;
+        }
+        .increment, .decrement, .reset {
+            background-color: #030136;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin: 10px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        p {
+            color: white;
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body>
+  <h1>Counter</h1>
+  <button class="increment" id="increment">Increment</button>
+  <button class="decrement" id="decrement">Decrement</button>
+  <button class="reset" id="reset">Reset</button>
+  <p id="counter">0</p>
+<script>
+    
+    let count = 0;
+    const counterDisplay = document.getElementById('counter');
+
+    document.getElementById('increment').addEventListener('click', () => {
+        count++;
+        counterDisplay.textContent = count;
+    });
+
+    document.getElementById('decrement').addEventListener('click', () => {
+        count--;
+        counterDisplay.textContent = count;
+    });
+
+    document.getElementById('reset').addEventListener('click', () => {
+        count = 0;
+        counterDisplay.textContent = count;
+    });
+</script>
+</body>
+</html>
